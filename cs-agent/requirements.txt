@@ -1,0 +1,6 @@
+langchain-core
+langgraph
+generative-ai-hub-sdk[all]
+python-dotenv
+requests
+flask

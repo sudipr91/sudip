@@ -1,0 +1,6 @@
+applications:
+name: po-release-agent
+memory: 512M
+buildpacks:
+python_buildpack
+command: python main.py
